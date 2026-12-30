@@ -1,0 +1,57 @@
+{
+  "id": "prism-pulse-dark",
+  "label": "Prism Pulse",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b0c15",
+    "foreground": "#edf0fb",
+    "primary": "#22d3ee",
+    "primaryForeground": "#06131a",
+    "codeForeground": "#67e8f9",
+    "sidebar": "#080911",
+    "card": "#131524",
+    "homeGlow": "#d946ef4a",
+    "border": "#8b5cf636",
+    "cardBorder": "#22d3ee30",
+    "link": "#60a5fa",
+    "success": "#34d399",
+    "warning": "#fbbf24",
+    "error": "#fb7185",
+    "sidebarStrong": "#05060b",
+    "cardStrong": "#191c30",
+    "borderStrong": "#a78bfa61",
+    "cardBorderStrong": "#22d3ee52"
+  },
+  "syntax": {
+    "comment": "#868fae",
+    "punctuation": "#94a3c4",
+    "property": "#67e8f9",
+    "deleted": "#fb7185",
+    "inserted": "#34d399",
+    "tag": "#f472b6",
+    "constant": "#c084fc",
+    "number": "#fbbf24",
+    "string": "#5eead4",
+    "attrName": "#a5b4fc",
+    "builtin": "#38bdf8",
+    "operator": "#f472b6",
+    "variable": "#e2e8f0",
+    "attrValue": "#6ee7b7",
+    "keyword": "#e879f9",
+    "function": "#60a5fa",
+    "className": "#fcd34d",
+    "regex": "#fb923c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/prism-pulse-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/prism-pulse-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}

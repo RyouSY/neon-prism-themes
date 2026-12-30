@@ -1,0 +1,57 @@
+{
+  "id": "neon-sunset-dark",
+  "label": "Neon Sunset",
+  "mode": "dark",
+  "seeds": {
+    "background": "#100b14",
+    "foreground": "#f7effa",
+    "primary": "#fb7185",
+    "primaryForeground": "#1a060b",
+    "codeForeground": "#fda4af",
+    "sidebar": "#0b070f",
+    "card": "#1a1221",
+    "homeGlow": "#fb923c42",
+    "border": "#f43f5e36",
+    "cardBorder": "#a855f738",
+    "link": "#38bdf8",
+    "success": "#34d399",
+    "warning": "#fcd34d",
+    "error": "#ff6b81",
+    "sidebarStrong": "#07040a",
+    "cardStrong": "#22172b",
+    "borderStrong": "#fb718560",
+    "cardBorderStrong": "#c084fc57"
+  },
+  "syntax": {
+    "comment": "#9b8aa8",
+    "punctuation": "#b3a3be",
+    "property": "#7dd3fc",
+    "deleted": "#ff6b81",
+    "inserted": "#34d399",
+    "tag": "#fb923c",
+    "constant": "#a78bfa",
+    "number": "#fcd34d",
+    "string": "#fdba74",
+    "attrName": "#c4b5fd",
+    "builtin": "#38bdf8",
+    "operator": "#f472b6",
+    "variable": "#f3e8ff",
+    "attrValue": "#fed7aa",
+    "keyword": "#fb7185",
+    "function": "#c084fc",
+    "className": "#67e8f9",
+    "regex": "#fbbf24"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/neon-sunset-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/neon-sunset-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}

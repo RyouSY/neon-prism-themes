@@ -1,0 +1,57 @@
+{
+  "id": "cyber-aurora-dark",
+  "label": "Cyber Aurora",
+  "mode": "dark",
+  "seeds": {
+    "background": "#071014",
+    "foreground": "#e8faf6",
+    "primary": "#34d399",
+    "primaryForeground": "#041610",
+    "codeForeground": "#5eead4",
+    "sidebar": "#050b0e",
+    "card": "#0f1c22",
+    "homeGlow": "#22d3ee40",
+    "border": "#34d39933",
+    "cardBorder": "#6366f13b",
+    "link": "#38bdf8",
+    "success": "#4ade80",
+    "warning": "#fbbf24",
+    "error": "#fb7185",
+    "sidebarStrong": "#030709",
+    "cardStrong": "#14242c",
+    "borderStrong": "#34d39959",
+    "cardBorderStrong": "#818cf859"
+  },
+  "syntax": {
+    "comment": "#7e9ca1",
+    "punctuation": "#92aeb3",
+    "property": "#67e8f9",
+    "deleted": "#fb7185",
+    "inserted": "#4ade80",
+    "tag": "#2dd4bf",
+    "constant": "#c4b5fd",
+    "number": "#fcd34d",
+    "string": "#99f6e4",
+    "attrName": "#a5b4fc",
+    "builtin": "#38bdf8",
+    "operator": "#38bdf8",
+    "variable": "#ecfeff",
+    "attrValue": "#6ee7b7",
+    "keyword": "#a78bfa",
+    "function": "#34d399",
+    "className": "#f472b6",
+    "regex": "#fb923c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/cyber-aurora-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/cyber-aurora-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}

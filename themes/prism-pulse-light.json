@@ -1,0 +1,57 @@
+{
+  "id": "prism-pulse-light",
+  "label": "Prism Pulse",
+  "mode": "light",
+  "seeds": {
+    "background": "#f6f7fd",
+    "foreground": "#17162e",
+    "primary": "#7c3aed",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#a21caf",
+    "sidebar": "#eef0fa",
+    "card": "#ffffff",
+    "homeGlow": "#e879f944",
+    "border": "#7c3aed26",
+    "cardBorder": "#06b6d42e",
+    "link": "#0284c7",
+    "success": "#059669",
+    "warning": "#b45309",
+    "error": "#e11d48",
+    "sidebarStrong": "#e4e7f7",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#7c3aed4d",
+    "cardBorderStrong": "#0891b24d"
+  },
+  "syntax": {
+    "comment": "#62698a",
+    "punctuation": "#5b6280",
+    "property": "#0e7490",
+    "deleted": "#e11d48",
+    "inserted": "#059669",
+    "tag": "#db2777",
+    "constant": "#6d28d9",
+    "number": "#c2410c",
+    "string": "#047857",
+    "attrName": "#4338ca",
+    "builtin": "#0369a1",
+    "operator": "#be185d",
+    "variable": "#1e1b4b",
+    "attrValue": "#0f766e",
+    "keyword": "#a21caf",
+    "function": "#2563eb",
+    "className": "#7e22ce",
+    "regex": "#ea580c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/prism-pulse-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/prism-pulse-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

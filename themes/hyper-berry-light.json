@@ -1,0 +1,57 @@
+{
+  "id": "hyper-berry-light",
+  "label": "Hyper Berry",
+  "mode": "light",
+  "seeds": {
+    "background": "#fdf4f8",
+    "foreground": "#281122",
+    "primary": "#be123c",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#a21caf",
+    "sidebar": "#f7eaf0",
+    "card": "#ffffff",
+    "homeGlow": "#e879f93d",
+    "border": "#be123c24",
+    "cardBorder": "#0d948829",
+    "link": "#4f46e5",
+    "success": "#0f766e",
+    "warning": "#b45309",
+    "error": "#dc2626",
+    "sidebarStrong": "#f0dce5",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#be123c4a",
+    "cardBorderStrong": "#0f766e4a"
+  },
+  "syntax": {
+    "comment": "#7d6073",
+    "punctuation": "#735869",
+    "property": "#0f766e",
+    "deleted": "#dc2626",
+    "inserted": "#0f766e",
+    "tag": "#be123c",
+    "constant": "#a21caf",
+    "number": "#b45309",
+    "string": "#0d9488",
+    "attrName": "#4338ca",
+    "builtin": "#0369a1",
+    "operator": "#be185d",
+    "variable": "#3b0764",
+    "attrValue": "#0f766e",
+    "keyword": "#be123c",
+    "function": "#4f46e5",
+    "className": "#a21caf",
+    "regex": "#c2410c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hyper-berry-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hyper-berry-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "holo-chrome-light",
+  "label": "Holo Chrome",
+  "mode": "light",
+  "seeds": {
+    "background": "#f4f8fc",
+    "foreground": "#162033",
+    "primary": "#0369a1",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#6d28d9",
+    "sidebar": "#eaf1f8",
+    "card": "#ffffff",
+    "homeGlow": "#7dd3fc42",
+    "border": "#6366f124",
+    "cardBorder": "#0ea5e929",
+    "link": "#2563eb",
+    "success": "#047857",
+    "warning": "#b45309",
+    "error": "#be123c",
+    "sidebarStrong": "#dfe9f4",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#6366f14a",
+    "cardBorderStrong": "#0284c74a"
+  },
+  "syntax": {
+    "comment": "#5d6b82",
+    "punctuation": "#546278",
+    "property": "#0369a1",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#be185d",
+    "constant": "#6d28d9",
+    "number": "#b45309",
+    "string": "#047857",
+    "attrName": "#1d4ed8",
+    "builtin": "#0284c7",
+    "operator": "#7e22ce",
+    "variable": "#1e293b",
+    "attrValue": "#0f766e",
+    "keyword": "#6d28d9",
+    "function": "#0369a1",
+    "className": "#be185d",
+    "regex": "#c2410c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/holo-chrome-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/holo-chrome-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

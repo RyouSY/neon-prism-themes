@@ -1,0 +1,57 @@
+{
+  "id": "neon-sunset-light",
+  "label": "Neon Sunset",
+  "mode": "light",
+  "seeds": {
+    "background": "#fcf7f9",
+    "foreground": "#221325",
+    "primary": "#db2777",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#c2410c",
+    "sidebar": "#f6eef3",
+    "card": "#ffffff",
+    "homeGlow": "#fb923c3b",
+    "border": "#db277724",
+    "cardBorder": "#8b5cf629",
+    "link": "#0369a1",
+    "success": "#059669",
+    "warning": "#b45309",
+    "error": "#dc2626",
+    "sidebarStrong": "#efe3ea",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#db27774a",
+    "cardBorderStrong": "#7c3aed47"
+  },
+  "syntax": {
+    "comment": "#77667d",
+    "punctuation": "#6e5e73",
+    "property": "#0369a1",
+    "deleted": "#dc2626",
+    "inserted": "#059669",
+    "tag": "#ea580c",
+    "constant": "#6d28d9",
+    "number": "#a16207",
+    "string": "#c2410c",
+    "attrName": "#6d28d9",
+    "builtin": "#0284c7",
+    "operator": "#db2777",
+    "variable": "#2e1065",
+    "attrValue": "#b45309",
+    "keyword": "#be123c",
+    "function": "#7c3aed",
+    "className": "#0e7490",
+    "regex": "#c2410c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/neon-sunset-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/neon-sunset-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

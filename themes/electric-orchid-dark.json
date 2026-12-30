@@ -1,0 +1,57 @@
+{
+  "id": "electric-orchid-dark",
+  "label": "Electric Orchid",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e0b16",
+    "foreground": "#f3eefe",
+    "primary": "#c084fc",
+    "primaryForeground": "#13071f",
+    "codeForeground": "#f9a8d4",
+    "sidebar": "#0a0710",
+    "card": "#171226",
+    "homeGlow": "#a855f748",
+    "border": "#c084fc36",
+    "cardBorder": "#60a5fa30",
+    "link": "#7dd3fc",
+    "success": "#34d399",
+    "warning": "#fcd34d",
+    "error": "#fb7185",
+    "sidebarStrong": "#06040b",
+    "cardStrong": "#1f1833",
+    "borderStrong": "#c084fc60",
+    "cardBorderStrong": "#60a5fa54"
+  },
+  "syntax": {
+    "comment": "#9085ad",
+    "punctuation": "#a296bd",
+    "property": "#93c5fd",
+    "deleted": "#fb7185",
+    "inserted": "#34d399",
+    "tag": "#f472b6",
+    "constant": "#d8b4fe",
+    "number": "#fcd34d",
+    "string": "#f9a8d4",
+    "attrName": "#93c5fd",
+    "builtin": "#67e8f9",
+    "operator": "#c084fc",
+    "variable": "#ede9fe",
+    "attrValue": "#fbcfe8",
+    "keyword": "#c084fc",
+    "function": "#60a5fa",
+    "className": "#fde68a",
+    "regex": "#fdba74"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/electric-orchid-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/electric-orchid-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}
